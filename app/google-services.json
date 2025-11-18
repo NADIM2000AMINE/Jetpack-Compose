@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "325121837788",
+    "project_id": "movieapp-1c672",
+    "storage_bucket": "movieapp-1c672.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:325121837788:android:86f7f423a802d1dd9e8219",
+        "android_client_info": {
+          "package_name": "com.example.estiamapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjW3agHieTEDxxuqwi-Btf6T6XAJyHjtw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Movies App</string>
+    <string name="hello_name">Hello %1$s!</string>
+    <string name="choose_language">Language</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">French</string>
+    <string name="main_title">My Movies</string>
+    <string name="main_tab">Main</string>
+    <string name="products_title">Products</string>
+    <string name="products_tab">Products</string>
+    <string name="users_title">Users</string>
+    <string name="movies_title" translatable="false" >Movies</string>
+    <string name="movies_tab" translatable="false" >Movies</string>
+    <string name="users_tab">Users</string>
+    <string name="users_db_title">DB Users</string>
+    <string name="users_db_tab">DB Users</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_action_description">Open settings</string>
+    <string name="logout">Log out</string>
+    <string name="user_info_title" >User Info</string>
+    <string name="user_info_tab" >User Info</string>
+</resources>
